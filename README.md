@@ -165,7 +165,7 @@ Follow these steps to run the complete application.
 Open CMD, PowerShell, or a terminal and execute:
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/Lebibe735/OnlineLibrary.git
 ```
 
 Navigate into the project directory:
